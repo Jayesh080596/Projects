@@ -1,0 +1,20 @@
+# Claude Code private config
+.claude/
+
+# Maven build output
+target/
+*.class
+
+# Test output & reports
+test-output/
+logs/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.DS_Store
+
+# Environment & credentials
+*.env
+*.properties.local
